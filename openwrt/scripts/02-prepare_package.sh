@@ -3,6 +3,7 @@
 # golang 1.27
 # rm -rf feeds/packages/lang/golang
 # git clone https://$github/gitbruc/packages_lang_golang -b 27.x feeds/packages/lang/golang
+sed -i 's/GO_DEFAULT_VERSION:=1.26/GO_DEFAULT_VERSION:=1.27/' feeds/packages/lang/golang/golang-values.mk
 
 # rust
 rm -rf feeds/packages/lang/rust
