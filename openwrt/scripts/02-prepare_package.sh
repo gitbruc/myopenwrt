@@ -1,8 +1,8 @@
 #!/bin/bash -e
 
 # golang 1.27
-rm -rf feeds/packages/lang/golang
-git clone https://$github/gitbruc/packages_lang_golang -b 27.x feeds/packages/lang/golang
+# rm -rf feeds/packages/lang/golang
+# git clone https://$github/gitbruc/packages_lang_golang -b 27.x feeds/packages/lang/golang
 
 # rust
 rm -rf feeds/packages/lang/rust
